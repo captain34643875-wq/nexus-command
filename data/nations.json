@@ -1,0 +1,86 @@
+[
+  {
+    "id": "USA",
+    "name": "United Republics",
+    "color": "#1a237e",
+    "capital": "New Capital",
+    "population": 331000000,
+    "economy": {
+      "gdp": 21000,
+      "budget": 5000,
+      "resources": {
+        "oil": 100,
+        "steel": 200,
+        "rare_earth": 50
+      }
+    },
+    "military": {
+      "army": 500,
+      "navy": 300,
+      "airforce": 400,
+      "manpower": 1000000
+    },
+    "politics": {
+      "stability": 85,
+      "ideology": "Democratic",
+      "public_opinion": 70
+    },
+    "coordinates": { "x": 200, "y": 300 }
+  },
+  {
+    "id": "CHN",
+    "name": "Eastern Union",
+    "color": "#b71c1c",
+    "capital": "Central Hub",
+    "population": 1400000000,
+    "economy": {
+      "gdp": 18000,
+      "budget": 4500,
+      "resources": {
+        "oil": 80,
+        "steel": 500,
+        "rare_earth": 150
+      }
+    },
+    "military": {
+      "army": 800,
+      "navy": 250,
+      "airforce": 300,
+      "manpower": 2000000
+    },
+    "politics": {
+      "stability": 90,
+      "ideology": "Authoritarian",
+      "public_opinion": 80
+    },
+    "coordinates": { "x": 700, "y": 350 }
+  },
+  {
+    "id": "RUS",
+    "name": "Northern Federation",
+    "color": "#01579b",
+    "capital": "Frost Citadel",
+    "population": 145000000,
+    "economy": {
+      "gdp": 5000,
+      "budget": 1200,
+      "resources": {
+        "oil": 300,
+        "steel": 150,
+        "rare_earth": 40
+      }
+    },
+    "military": {
+      "army": 600,
+      "navy": 100,
+      "airforce": 200,
+      "manpower": 800000
+    },
+    "politics": {
+      "stability": 75,
+      "ideology": "Oligarchic",
+      "public_opinion": 60
+    },
+    "coordinates": { "x": 650, "y": 150 }
+  }
+]

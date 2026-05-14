@@ -1,0 +1,64 @@
+.hud-top {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 50px;
+    background: linear-gradient(to bottom, var(--panel-bg), transparent);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+    border-bottom: 1px solid var(--border-color);
+    box-sizing: border-box;
+}
+
+.resource-bar {
+    display: flex;
+    gap: 20px;
+}
+
+.resource-item {
+    font-size: 14px;
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
+.panel {
+    position: absolute;
+    background: var(--panel-bg);
+    border: 1px solid var(--border-color);
+    padding: 15px;
+    backdrop-filter: blur(5px);
+}
+
+#nation-panel {
+    bottom: 20px;
+    left: 20px;
+    width: 300px;
+    height: 400px;
+}
+
+#news-ticker {
+    position: absolute;
+    bottom: 20px;
+    right: 20px;
+    width: 400px;
+    height: 150px;
+    overflow-y: auto;
+    font-size: 12px;
+    color: #aaa;
+}
+
+.btn {
+    background: #1a1c22;
+    border: 1px solid var(--accent-color);
+    color: var(--accent-color);
+    padding: 5px 15px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.btn:hover {
+    background: var(--accent-color);
+    color: #000;
+}

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS COMMAND | Global Strategy Simulator</title>
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/ui.css">
+</head>
+<body>
+    <div id="game-container">
+        <canvas id="game-canvas"></canvas>
+        
+        <div id="ui-layer">
+            <!-- Top HUD -->
+            <div class="hud-top interactive">
+                <div class="resource-bar">
+                    <div class="resource-item">BUDGET: <span id="budget-val">0</span></div>
+                    <div class="resource-item">OIL: <span id="oil-val">0</span></div>
+                    <div class="resource-item">STEEL: <span id="steel-val">0</span></div>
+                </div>
+                <div id="date-display" style="color: var(--accent-color); font-weight: bold;">2026-05-14</div>
+                <div class="controls">
+                    <span id="speed-val">1x</span>
+                    <button class="btn" id="pause-btn">PAUSE</button>
+                    <button class="btn" id="speed-btn">SPEED+</button>
+                </div>
+            </div>
+
+            <!-- Nation Detail Panel -->
+            <div id="nation-panel" class="panel interactive">
+                <h3>SELECT A NATION</h3>
+                <p>Click on a territory to view details.</p>
+            </div>
+
+            <!-- News Ticker -->
+            <div id="news-ticker" class="panel interactive">
+                <div style="border-bottom: 1px solid var(--accent-color); margin-bottom: 5px; font-weight: bold;">GLOBAL NEWS FEED</div>
+                <div id="news-content"></div>
+            </div>
+        </div>
+    </div>
+
+    <script type="module" src="main.js"></script>
+</body>
+</html>

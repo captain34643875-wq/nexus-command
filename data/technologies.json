@@ -1,0 +1,24 @@
+{
+  "military": [
+    {
+      "id": "drone_swarm",
+      "name": "Drone Swarms",
+      "cost": 500,
+      "effect": "Increases army combat effectiveness by 15%"
+    },
+    {
+      "id": "stealth_tech",
+      "name": "Stealth Technology",
+      "cost": 1000,
+      "effect": "Reduces detection by enemy satellites"
+    }
+  ],
+  "cyber": [
+    {
+      "id": "firewall_v2",
+      "name": "Advanced Firewalls",
+      "cost": 300,
+      "effect": "Increases defense against cyber attacks"
+    }
+  ]
+}

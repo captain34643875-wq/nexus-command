@@ -1,0 +1,17 @@
+{
+  "oil": {
+    "name": "Oil",
+    "description": "Essential for military movement and industrial production.",
+    "base_price": 50
+  },
+  "steel": {
+    "name": "Steel",
+    "description": "Required for constructing buildings and military equipment.",
+    "base_price": 30
+  },
+  "rare_earth": {
+    "name": "Rare Earth Elements",
+    "description": "Critical for advanced electronics, drones, and cyber warfare.",
+    "base_price": 120
+  }
+}
